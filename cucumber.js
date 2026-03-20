@@ -6,7 +6,7 @@ module.exports = {
         ],
         paths: ["tests/features/*.feature"],
         publishQuiet: true,
-        format: ["progress", "html:reports/cucumber-report.html"]
+        format: ["progress", "allure-cucumberjs/reporter"]
     },
 
     TestAutomation: {
@@ -21,7 +21,7 @@ module.exports = {
     publishQuiet: true,
     format: [
       "progress",
-      "html:reports/cucumber-report.html"
+      "allure-cucumberjs/reporter"
     ]
   },
 
@@ -37,7 +37,7 @@ module.exports = {
     publishQuiet: true,
     format: [
       "progress",
-      "html:reports/cucumber-report.html"
+      "allure-cucumberjs/reporter"
     ]
   }
 }
